@@ -9,6 +9,7 @@ pattern: features are modules under `modules/`, composed by name per host.
 [![Nix flake](https://img.shields.io/badge/nix-flake-5277C3?logo=nixos&logoColor=white)](./flake.nix)
 [![dendritic](https://img.shields.io/badge/structure-dendritic-2aa889)](https://github.com/mightyiam/dendritic)
 [![checks](https://img.shields.io/badge/checks-nix%20flake%20check-brightgreen)](./modules/checks.nix)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
 
 ## Hosts
 
@@ -147,3 +148,13 @@ partitioning, firmware, first rebuild).
 
 Keep this repository private. `firmware/` contains extracted Apple device
 firmware and must not be published.
+
+## License
+
+This repository is licensed under the MIT + NO CLAUDE License
+([`MITNC-1.0`](./LICENSE), SPDX `LicenseRef-MITNC-1.0`).
+Permissive MIT-style terms apply to everyone except Anthropic, PBC (and
+affiliates, personnel acting on its behalf, and Anthropic-operated systems)
+as defined in [`LICENSE`](./LICENSE). GitHub will display this as a custom
+(`Other`) license. Third-party packages vendored or wrapped here keep their
+own licenses (for example Cursor Origin in `pkgs/origin.nix`).
