@@ -9,6 +9,7 @@
       config.flake.modules.darwin.roon-server
       config.flake.modules.darwin.onepassword
       config.flake.modules.darwin.obsidian
+      config.flake.modules.darwin.clanker
       config.flake.modules.generic.tailscale
     ];
 
