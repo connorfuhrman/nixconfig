@@ -11,18 +11,19 @@
       agentUser = "clanker";
       agentHome = "/Users/${agentUser}";
       workspace = "${agentHome}/workspace";
-      postActivationBody = builtins.replaceStrings
-        [
-          "@clankerHome@"
-          "@clankerUser@"
-          "@workspace@"
-        ]
-        [
-          agentHome
-          agentUser
-          workspace
-        ]
-        (builtins.readFile ./clanker/post-activation.sh);
+      postActivationBody =
+        builtins.replaceStrings
+          [
+            "@clankerHome@"
+            "@clankerUser@"
+            "@workspace@"
+          ]
+          [
+            agentHome
+            agentUser
+            workspace
+          ]
+          (builtins.readFile ./clanker/post-activation.sh);
     in
     {
       programs.bash.enable = true;
